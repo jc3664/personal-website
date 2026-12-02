@@ -236,3 +236,19 @@ body {
 .project-row .project-description p {
     max-width: none;
 }
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin: 10px 0;
+}
+
+.tag {
+    background-color: #7a8580;
+    color: white;
+    font-size: 14px;
+    padding: 4px 14px;
+    border-radius: 999px;
+}
