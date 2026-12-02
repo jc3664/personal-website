@@ -241,7 +241,7 @@ body {
 .tags {
     display: flex;
     flex-wrap: wrap;
-    justify-content: left;
+    justify-content: flex-start;
     gap: 8px;
     margin: 10px 0;
 }
