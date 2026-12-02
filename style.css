@@ -144,6 +144,7 @@ body {
 
 #footer a {
     color: white;
+    text-decoration: none; 
 }
 
 .w3-content {
