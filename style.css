@@ -264,3 +264,13 @@ body {
     background-color: white;
     color: #7a8580;
 }
+
+.mySlides {
+    display: none;
+}
+
+.mySlides img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+}
