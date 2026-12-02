@@ -2,7 +2,7 @@
 <html>
 
 <head> 
-    <title> Revit Project Experience Page </title>
+    <title> ANSYS Project Experience Page </title>
     <link rel="stylesheet" href ="style.css">
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
 </head>
@@ -23,23 +23,97 @@
         
 </nav>
 
-<div class="overall-project">
-<div class="w3-content w3-display-container">
-    <img class="mySlides" src="images/cee4745/img_0.jpg">
-    <img class="mySlides" src="images/cee4745/img_1.jpg">
-    <img class="mySlides" src="images/cee4745/img_2.jpg">
-    <img class="mySlides" src="images/cee4745/img_4.jpg">
-    <img class="mySlides" src="images/cee4745/img_5.jpg">
-    <img class="mySlides" src="images/cee4745/img_6.jpg">
-    <img class="mySlides" src="images/cee4745/img_7.jpg">
-    <img class="mySlides" src="images/cee4745/img_8.jpg">
+<h1>
+    Structural Design & Analysis 
+</h1>
+
+<!-- Inspiration --> 
+<div class = "project-row"> 
+    <div class = "project-image">
+        <img src="images/cee4745/img_0.jpg">
+        <p class ="image-caption"> Fig 1: Flower Cloud Shape from Spongebob SquarePants. </p>
+    </div>
+</div>
+
+<div class="project-description">
+    <p> In my CEE 4745: Automation in Concrete class, I learned how to optimize designs to withstand different loadings. In this class, we were tasked to design a structural model to be printed using 3D printed concrete and test it under an applied loading. We were given creative freedom in developing our designs, and our inspiration came from the iconic flower-shaped cloud from Spongebob SquarePants. For our initial design, we wanted to recreate the appearance of the cloud by having a seperate inner circle surrounded by an outer flower pattern. However, we quickly ran into a challenge. The structure needed to be printed using a continuous toolpath, meaning we could not keep the two patterns completely seperate. We experimented with several different patterns before finding a way to connect the design into one continuous path. Using Rhino 3D, we developed our initial model and continued making adjustments. 
+    </p>
+</div>
+
+<!-- Initial Design --> 
+<div class = "project-row"> 
+    <div class="w3-content w3-display-container">
+        <div class="project-slide">
+            <img src="images/cee4745/img_1.jpg">
+            <p class="image-caption">Fig 2: ____ </p>
+        </div>
+
+        <div class="project-slide">
+            <img src="images/cee4745/img_2.jpg">
+            <p class="image-caption">Fig 3: ____</p>
+        </div>
+
+        <div class="project-slide">
+            <img src="images/cee4745/img_3.jpg">
+            <p class="image-caption">Fig 4: ____</p>
+        </div>
     
     <button class="w3-button w3-display-left"
     onclick="plusDivs(-1)">&#10094;</button>
     
     <button class="w3-button w3-display-right"
     onclick="plusDivs(+1)">&#10095;</button>
+    </div>
+
+    <div class="project-description">
+        <p>
+        After receiving feedback about the amount of concrete required for our intial design, we decided to reduce the overall width of our structure. We also reconsidered our reinforcement layout after modeling the structure in ANSYS. The analysis showed that the highest stress concentrations were expected near the middle of the structure, so we added circular rebar in that area to provide additional reinforcement. 
+        </p>
+    </div>
 </div>
+
+<!--Final Design--> 
+<div class = "project-row"> 
+    <div class="w3-content w3-display-container">
+        <div class="project-slide">
+            <img src="images/cee4745/img_4.jpg">
+            <p class="image-caption">Fig 5: ____ </p>
+        </div>
+
+        <div class="project-slide">
+            <img src="images/cee4745/img_5.jpg">
+            <p class="image-caption">Fig 6: ____</p>
+        </div>
+
+        <div class="project-slide">
+            <img src="images/cee4745/img_6.jpg">
+            <p class="image-caption">Fig 7: ____</p>
+        </div>
+
+        <div class="project-slide">
+            <img src="images/cee4745/img_7.jpg">
+            <p class="image-caption">Fig 8: ____</p>
+        </div>
+
+        <div class="project-slide">
+            <img src="images/cee4745/img_8.jpg">
+            <p class="image-caption">Fig 9: ____</p>
+        </div>
+    
+    <button class="w3-button w3-display-left"
+    onclick="plusDivs(-1)">&#10094;</button>
+    
+    <button class="w3-button w3-display-right"
+    onclick="plusDivs(+1)">&#10095;</button>
+    </div>
+
+    <div class="project-description">
+        <p>
+    Looking back, one of the biggest things I learned was that the first design is rarely the final design. I had to learn to adapt our original idea to account for practical constraints, such as the continuous toolpath, material use, and structural performance. This project also gave me experience in tools like Rhino 3D and ANSYS to inform design decisions. 
+    </p>
+    </div>
+</div>
+
     
 <script> 
     let slideIndex = 1;
@@ -62,28 +136,8 @@
       slides[slideIndex - 1].style.display = "block";
     }
 
-</script>
-    
-<div class="project-description">
-<h1>
-    Structural Design & Analysis 
-</h1>
+</script>  
 
-<p>
-In my CEE 4745: Automation in Concrete class, I learned how to optimize designs to withstand different loadings. In this class, we were tasked to design a structural model to be printed using 3D printed concrete and test it under an applied loading. We were given creative freedom in developing our designs, and our inspiration came from the iconic flower-shaped cloud from Spongebob SquarePants. For our initial design, we wanted to recreate the appearance of the cloud by having a seperate inner circle surrounded by an outer flower pattern. However, we quickly ran into a challenge. The structure needed to be printed using a continuous toolpath, meaning we could not keep the two patterns completely seperate. We experimented with several different patterns before finding a way to connect the design into one continuous path. Using Rhino 3D, we developed our initial model and continued making adjustments. 
-</p>
-</div>
-
-</div>
-    
-<div class="project-text">
-<p>
-After receiving feedback about the amount of concrete required for our intial design, we decided to reduce the overall width of our structure. We also reconsidered our reinforcement layout after modeling the structure in ANSYS. The analysis showed that the highest stress concentrations were expected near the middle of the structure, so we added circular rebar in that area to provide additional reinforcement. 
-</p>
-<p>
-Looking back, one of the biggest things I learned was that the first design is rarely the final design. I had to learn to adapt our original idea to account for practical constraints, such as the continuous toolpath, material use, and structural performance. This project also gave me experience in tools like Rhino 3D and ANSYS to inform design decisions. 
-</p>
-</div>
     
 <!-- Footer for Contact Info -->
 <section id="footer">
