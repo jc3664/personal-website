@@ -316,6 +316,8 @@ body {
 
 .project-page {
     max-width: 1400px;
+    margin: 0 auto;
+    padding: 65px 40px;
 }
 
 .project-page h1 {
@@ -326,4 +328,9 @@ body {
 
 .project-page h2 {
     margin-top: 30px;
+}
+
+.project-page p {
+    max-width: none;
+    font-size: 17px;
 }
