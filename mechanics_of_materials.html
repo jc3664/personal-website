@@ -31,108 +31,6 @@
     <p> We developed an improved design and compared its performance against a baseline M42 steel wrench. Using hand calculations and ANSYS finite element analysis (FEA), we evaluated stress distribution and handle deflection under the applied torque.
         We also considered material selection, cost, weight, and environmental impact. </p>
 
-    <!-- Baseline Design -->
-    <h2>Baseline Design: M42 Steel</h2>
-
-    <p>
-        We first evaluated a baseline torque wrench made from M42 steel to establish a reference for comparison. Using beam theory, we
-        calculated the maximum bending stress and handle deflection.
-        We then modeled the wrench in ANSYS to evaluate its structural
-        performance.
-    </p>
-
-    <p>
-        The hand calculations and ANSYS results showed similar handle
-        deflections, but ANSYS predicted higher maximum stresses.
-        This difference likely occurred because our simplified beam
-        calculations did not account for localized stress concentrations
-        throughout the geometry.
-    </p>
-
-    <table class="results-table">
-        <tr>
-            <th>Property</th>
-            <th>Hand Calculations</th>
-            <th>ANSYS</th>
-        </tr>
-        <tr>
-            <td>Maximum Stress</td>
-            <td>35,556 psi</td>
-            <td>67,172 psi</td>
-        </tr>
-        <tr>
-            <td>Deflection</td>
-            <td>0.42 in</td>
-            <td>0.47 in</td>
-        </tr>
-    </table>
-
-    <!-- Improved Design -->
-    <h2>Improved Design: Ti-6Al-6V-2Sn Annealed</h2>
-
-    <p>
-        To improve the wrench's performance, we selected
-        Ti-6Al-6V-2Sn annealed, a titanium alloy known for its
-        high strength-to-weight ratio and fracture toughness.
-    </p>
-
-    <p>
-        We modified the wrench dimensions to increase handle flexibility
-        while maintaining the required mechanical properties. Our final
-        design measured 17 inches in length, 0.5 inches in width, and
-        0.3 inches in thickness.
-    </p>
-
-    <p>
-        We used hand calculations and ANSYS to evaluate the updated
-        design. The results showed an increase in handle deflection
-        compared to the baseline design, while maintaining relatively
-        low maximum bending stress.
-    </p>
-
-    <table class="results-table">
-        <tr>
-            <th>Property</th>
-            <th>Hand Calculations</th>
-            <th>ANSYS</th>
-        </tr>
-        <tr>
-            <td>Maximum Stress</td>
-            <td>48,000 psi</td>
-            <td>51,164 psi</td>
-        </tr>
-        <tr>
-            <td>Deflection</td>
-            <td>1.10 in</td>
-            <td>0.92 in</td>
-        </tr>
-    </table>
-
-    <h3>Material Properties</h3>
-
-    <table class="results-table">
-        <tr>
-            <th>Property</th>
-            <th>Value</th>
-        </tr>
-        <tr>
-            <td>Tensile Strength</td>
-            <td>152,000 psi</td>
-        </tr>
-        <tr>
-            <td>Young's Modulus</td>
-            <td>16.8 × 10⁶ psi</td>
-        </tr>
-        <tr>
-            <td>Fracture Toughness</td>
-            <td>68,300 psi√in</td>
-        </tr>
-        <tr>
-            <td>Density</td>
-            <td>0.165 lb/in³</td>
-        </tr>
-    </table>
-
     <!-- Key Takeaways -->
     <h2>Key Takeaways</h2>
 
@@ -145,11 +43,7 @@
     </p>
 
     <p>
-        One important takeaway was understanding the limitations of
-        simplified hand calculations. While beam theory provided
-        reasonable displacement estimates, ANSYS revealed localized
-        stress concentrations that were not captured by our analytical
-        model.
+        One important takeaway was understanding the limitations of simplified hand calculations. While beam theory provided reasonable displacement estimates, ANSYS revealed localized stress concentrations that were not captured by our analytical model.
     </p>
 
     <iframe
