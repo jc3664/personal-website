@@ -274,3 +274,29 @@ body {
     height: 300px;
     object-fit: contain;
 }
+
+.timeline {
+    border-left: 2 px solid #7a8580;
+    margin-left: 10px;
+    padding-left: 30px;
+}
+
+.timeline-item {
+    margin-bottom: 40px;
+}
+
+.timeline-item h3 {
+    color: #7a8580;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.timeline-item h4 {
+    color: #7a8580;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.timeline-item p {
+    font-size: 16px;
+}
