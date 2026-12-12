@@ -301,39 +301,16 @@ body {
     font-size: 16px;
 }
 
+.project-page {
+    max-width: 1400px;
+}
 
 .project-page h1 {
+    font-size: 40px;
     color: #7a8580;
-    font-size: 36px;
+    margin-bottom: 30px;
 }
 
 .project-page h2 {
-    margin-top: 40px;
-}
-
-.project-page h3 {
-    color: #7a8580;
-    font-size: 20px;
-}
-
-.results-table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 25px 0 40px 0;
-    text-align: left;
-}
-
-.results-table th,
-.results-table td {
-    border: 1px solid #b8b8a6;
-    padding: 12px;
-}
-
-.results-table th {
-    background-color: #7a8580;
-    color: white;
-}
-
-.results-table td {
-    color: #7a8580;
+    margin-top: 30px;
 }
