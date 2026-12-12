@@ -283,6 +283,7 @@ body {
 
 .timeline-item {
     margin-bottom: 40px;
+    position: relative;
 }
 
 .timeline-item h3 {
@@ -299,6 +300,18 @@ body {
 
 .timeline-item p {
     font-size: 16px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -44px;
+    top: 5px;
+    width: 14px;
+    height: 14px;
+    background-color: #7a8580;
+    border: 3px solid #f7f8fa;
+    border-radius: 50%;
 }
 
 .project-page {
