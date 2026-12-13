@@ -148,6 +148,29 @@
     </div>
 
 </div>
+</div>
+
+    <script>
+    let revitSlideIndex = 1;
+    showRevitSlides(revitSlideIndex);
+
+    function changeRevitSlides(n) {
+        showRevitSlides(revitSlideIndex += n);
+    }
+
+    function showRevitSlides(n) {
+        const slides = document.querySelectorAll(".project-row .project-slide");
+
+        if (n > slides.length) {revitSlideIndex = 1}
+        if (n < 1) {revitSlideIndex = slides.length}
+
+        slides.forEach(slide => {
+            slide.style.display = "none";
+        });
+
+        slides[revitSlideIndex - 1].style.display = "block";
+    }
+</script>
 
 <div class="project-text">
     <h2>Construction Documents</h2>
